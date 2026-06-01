@@ -2,22 +2,24 @@
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: var(--radius);
-    overflow: hidden
+    overflow: hidden;
+    border-radius: 0 0 10px 10px;
 }
 
 .product-img {
-    background: var(--bg);
-    height: 200px;
+    background: #ddd;
+    height: 320px;
     display: flex;
     align-items: center;
     justify-content: center;
     position: relative;
-    overflow: hidden
+    overflow: hidden;
+    border-radius: 10px 10px 0 0
 }
 
 .product-img img {
-    width: 140px;
-    height: 140px;
+    width: 70%;
+    height: 70%;
     object-fit: contain
 }
 

@@ -10,7 +10,7 @@ const ProductCard = ({ product }) => {
   if (!product) return null;
 
   return (
-    <div id={product.id} className="product-card px-2 shadow-md w-80">
+    <div id={product.id} className="product-card shadow-md w-80">
       <div className="product-img relative">
         <img src={product.image} alt={product.title} />
       </div>

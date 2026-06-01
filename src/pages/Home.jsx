@@ -24,7 +24,7 @@ const Home = () => {
         {loading && <p className="text-center text-lg">Loading products...</p>}
         {error && <p className="text-center text-red-500">Error: {error}</p>}
         {products && (
-          <div className="flex flex-wrap gap-4 justify-center">
+          <div className="flex flex-wrap gap-6 justify-center">
             {products.map((product) => (
               <ProductCard key={product.id} product={product} />
             ))}
